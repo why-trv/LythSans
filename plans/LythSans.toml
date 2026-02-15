@@ -1,5 +1,5 @@
-family = "Lyth Mono"
-spacing = "normal"
+family = "Lyth Sans"
+spacing = "quasi-proportional"
 serifs = "sans"
 noCvSs = true
 exportGlyphNames = false
@@ -24,7 +24,7 @@ capital-e = "serifless"
 capital-f = "serifless"
 capital-g = "toothless-corner-serifless-hooked"
 capital-h = "serifless"
-capital-i = "serifed"
+capital-i = "serifless"
 capital-j = "serifless"
 capital-k = "symmetric-connected-serifless"
 capital-l = "serifless"
@@ -46,18 +46,18 @@ b = "toothed-serifless"
 c = "serifless"
 d = "toothed-serifless"
 e = "flat-crossbar"
-f = "flat-hook-serifless"
+f = "flat-hook-serifless-crossbar-at-x-height"
 g = "single-storey-serifless"
 h = "straight-serifless"
-i = "serifed"
-j = "flat-hook-serifed"
+i = "serifless"
+j = "flat-hook-serifless"
 k = "symmetric-connected-serifless"
-l = "serifed-semi-tailed"
+l = "flat-tailed"
 m = "serifless"
 n = "straight-serifless"
 p = "eared-serifless"
 q = "straight-serifless"
-r = "serifless"
+r = "compact-serifless"
 s = "serifless"
 t = "flat-hook-short-neck2"
 u = "toothed-serifless"
@@ -67,10 +67,10 @@ x = "straight-serifless"
 y = "straight-serifless"
 z = "straight-serifless"
 lower-theta = "oval"
-tittle = "square"
-diacritic-dot = "square"
-punctuation-dot = "square"
-braille-dot = "square"
+tittle = "round"
+diacritic-dot = "round"
+punctuation-dot = "round"
+braille-dot = "round"
 tilde = "low"
 asterisk = "penta-mid"
 underscore = "high"
@@ -107,17 +107,17 @@ enables = [
 ]
 
 [weights.Light]
-shape = 320
+shape = 285
 menu = 300
 css = 300
 
 [weights.Regular]
-shape = 415
+shape = 380
 menu = 400
 css = 400
 
 [weights.Medium]
-shape = 510
+shape = 480
 menu = 500
 css = 500
 
@@ -127,10 +127,7 @@ menu = 700
 css = 700
 
 [widths.Normal]
-# With the metricOverride heights, I'm kinda sorta aiming at a slightly larger actual font size
-# (but not as large as going up half a step like 12 to 12.5 pt), so the width is also a bit larger,
-# which to me seems to balance it out a bit.
-shape = 604
+shape = 560
 menu = 5
 css = "normal"
 
@@ -147,27 +144,21 @@ menu = "italic"
 css = "italic"
 
 [metricOverride]
-xHeight = 540
-cap = 720
-ascender = 735
-sb = 'blend(weight, [400, 90], [700, 78])'
+xHeight = 525
+cap = 710
+ascender = 725
+sb = 'blend(weight, [400, 63], [700, 54])'
 
 accentWidth = 200
 accentClearance = 80
 accentHeight = 170
 accentStackOffset = 208
 
-# From my experience on macOS, different editors seem to treat leading differently:
-# - some ignore it altogether (e.g. VS Code)
-# - others seem to react to changing leading in steps (e.g. Xcode, where nothing happens until it crosses a
-#   certain threshold where it suddenly becomes way tighter or way more relaxed).
-# Leading also affects how text selection is rendered (too much leading -> text sits too on low in selection background).
-# This value seemed a decent compromise for the set of apps I'm using and my preferences, YMMV.
-leading = 1170
+leading = 1250
 parenSize = 950
+periodSize = 'blend(weight, [100, 110], [400, 120], [900, 160])'
 # Using defaults for dotSize, but we could do something like this:
 # dotSize = 'blend(weight, [100, 120], [400, 135], [900, 170])'
-periodSize = 150
 
 essRatio = 1.03
 essRatioUpper = 1.03
@@ -176,12 +167,12 @@ essRatioQuestion = 1.03
 
 # These basically define the squareness/roundness of the character shapes.
 # Default iosevka is around 200, while 160 gets us to Berkeley Mono territory.
-archDepth = 185
-smallArchDepth = 190
+archDepth = 235
+smallArchDepth = 240
 
 [namingOverride]
 copyright = "Copyright 2015-2026, Renzhi Li (aka. Belleve Invis, belleve@typeof.net). Build configuration (c) 2026, Yuri Turov"
-description = "Lyth Mono is a custom build of Iosevka, a monospace font family for programming. http://github.com/why-trv/LythMono, http://be5invis.github.io/Iosevka"
+description = "Lyth Sans is a quasi-proportional custom build of Iosevka. http://github.com/why-trv/LythSans, http://be5invis.github.io/Iosevka"
 manufacturer = "Belleve Invis, Yuri Turov"
 designer = "Belleve Invis, Yuri Turov"
-version = "0.10.0"
+version = "0.1.0"
